@@ -37,7 +37,7 @@
     "@clack/prompts": "1.9.0",
     "@dontpanic/config": "workspace:*",
     "@types/node": "26.6.11",
-    "eslint": "^10.15.0",
+    "eslint": "^10.16.0",
     "picocolors": "^1.1.1",
     "tsup": "^9.0.0",
     "typescript": "6.0.3",
